@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Mateus Antonio de Oliveira Calori</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho principal com menu de navegação fixo -->
+    <header class="cabecalho">
+        <nav class="menu">
+            <h1 class="logo">Mateus Calori</h1>
+
+            <!-- Botão utilizado em telas menores para abrir/fechar o menu -->
+            <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu">☰</button>
+
+            <ul class="links-menu" id="linksMenu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção inicial de apresentação -->
+        <section class="hero">
+            <div class="hero-texto">
+                <p class="destaque">Portfólio pessoal</p>
+                <h2>Olá, eu sou Mateus Antonio de Oliveira Calori</h2>
+                <p>
+                    Profissional da área da saúde, educação e gestão, com experiência em enfermagem,
+                    docência, desenvolvimento humano e gestão estratégica de serviços de saúde.
+                </p>
+                <a class="botao" href="#contato">Entrar em contato</a>
+            </div>
+        </section>
+
+        <!-- Seção obrigatória: Sobre mim -->
+        <section class="secao" id="sobre">
+            <h2>Sobre mim</h2>
+            <p>
+                Sou Mateus Antonio de Oliveira Calori, profissional com trajetória voltada à enfermagem,
+                gestão em saúde, educação e desenvolvimento de pessoas. Tenho interesse em inovação,
+                tecnologia aplicada à saúde, melhoria de processos e construção de soluções que unam
+                conhecimento técnico, cuidado humanizado e eficiência organizacional.
+            </p>
+            <p>
+                Entre meus interesses pessoais e profissionais estão o estudo contínuo, a docência,
+                a análise de dados em saúde, a elaboração de projetos e o desenvolvimento de estratégias
+                para melhorar a qualidade da assistência e da gestão.
+            </p>
+        </section>
+
+        <!-- Seção obrigatória: Formação -->
+        <section class="secao" id="formacao">
+            <h2>Formação</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Graduação</h3>
+                    <p>Enfermagem - Universidade São Francisco (USF).</p>
+                </article>
+
+                <article class="card">
+                    <h3>Pós-graduação e especializações</h3>
+                    <p>Gestão em Enfermagem, Docência, Enfermagem do Trabalho e MBA Executivo em Saúde.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Desenvolvimento profissional</h3>
+                    <p>Formação em Executive Coach, Programação Neurolinguística e gestão estratégica em saúde.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Idiomas</h3>
+                    <p>Português nativo. Inglês em desenvolvimento para leitura técnica e comunicação profissional.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção obrigatória: Portfólio -->
+        <section class="secao" id="portfolio">
+            <h2>Portfólio</h2>
+            <p>
+                Abaixo estão alguns exemplos de trabalhos e áreas de atuação que representam minha trajetória.
+                Os links podem ser atualizados posteriormente com projetos publicados no GitHub ou em outras plataformas.
+            </p>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Projeto de Gestão em Saúde</h3>
+                    <p>Desenvolvimento de indicadores, análise de custos assistenciais e acompanhamento de carteiras.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver exemplo</a>
+                </article>
+
+                <article class="card">
+                    <h3>Educação em Enfermagem</h3>
+                    <p>Produção de materiais didáticos, estudos de caso, roteiros de aula e atividades avaliativas.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver exemplo</a>
+                </article>
+
+                <article class="card">
+                    <h3>Programação Web</h3>
+                    <p>Criação deste portfólio online utilizando HTML5, CSS3 e JavaScript puro.</p>
+                    <a href="#sobre">Ver este site</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção obrigatória: Contato com formulário validado por JavaScript -->
+        <section class="secao" id="contato">
+            <h2>Contato</h2>
+            <p>Preencha o formulário abaixo para simular o envio de uma mensagem.</p>
+
+            <form id="formContato" class="formulario">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit" class="botao">Enviar mensagem</button>
+                <p id="mensagemRetorno" class="mensagem-retorno"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 - Mateus Antonio de Oliveira Calori. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

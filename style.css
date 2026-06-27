@@ -1,0 +1,221 @@
+/* Estilização geral da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e menu */
+.cabecalho {
+    background-color: #0f3d5e;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+}
+
+.links-menu {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.links-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.links-menu a:hover {
+    color: #f5c542;
+}
+
+.botao-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Área de destaque inicial */
+.hero {
+    background: linear-gradient(135deg, #0f3d5e, #2b7a78);
+    color: #ffffff;
+    padding: 90px 24px;
+    text-align: center;
+}
+
+.hero-texto {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+    margin-bottom: 16px;
+}
+
+.destaque {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #f5c542;
+    margin-bottom: 10px;
+}
+
+/* Seções do site */
+.secao {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.secao h2 {
+    font-size: 2rem;
+    color: #0f3d5e;
+    margin-bottom: 20px;
+    border-left: 6px solid #f5c542;
+    padding-left: 12px;
+}
+
+.secao p {
+    margin-bottom: 16px;
+}
+
+/* Cards utilizados nas seções de formação e portfólio */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 61, 94, 0.12);
+}
+
+.card h3 {
+    color: #0f3d5e;
+    margin-bottom: 10px;
+}
+
+.card a {
+    color: #0f3d5e;
+    font-weight: bold;
+}
+
+/* Botões */
+.botao {
+    display: inline-block;
+    background-color: #f5c542;
+    color: #1f2933;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #e3b536;
+}
+
+/* Formulário de contato */
+.formulario {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 61, 94, 0.12);
+    max-width: 650px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #0f3d5e;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.mensagem-retorno {
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #0f3d5e;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsividade para celulares e tablets */
+@media (max-width: 768px) {
+    .botao-menu {
+        display: block;
+    }
+
+    .links-menu {
+        display: none;
+        position: absolute;
+        top: 68px;
+        right: 0;
+        width: 100%;
+        background-color: #0f3d5e;
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 0;
+    }
+
+    .links-menu.ativo {
+        display: flex;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
